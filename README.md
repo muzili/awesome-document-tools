@@ -226,6 +226,7 @@ Structured Document Model
 - [reveal.js](https://github.com/hakimel/reveal.js)
 - [Quarto](https://github.com/quarto-dev/quarto-cli)
 - [LibreOffice Impress](https://github.com/LibreOffice/core)
+- [Orkas](https://orkas.ai/agents/ppt-maker/?source=gh_muzilidocs)
 
 ---
 
