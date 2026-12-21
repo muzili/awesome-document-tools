@@ -458,6 +458,7 @@ Potential projects/ecosystems to evaluate:
 
 - [Model Context Protocol](https://github.com/modelcontextprotocol) — standard tool/resource interface for AI applications
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) — reference MCP servers and integrations
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - Document-specific MCP servers should be evaluated for maintenance status, sandboxing, permissions, file-system access, and output fidelity.
 
 > **Curation principle:** Prefer tools that expose structured document operations rather than only "convert file to text".
